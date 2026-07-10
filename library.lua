@@ -767,8 +767,8 @@ local function createList(option, parent, holder)
 		Size = UDim2.new(1, 0, 1, 0),
 		BackgroundTransparency = 1,
 		BorderSizePixel = 0,
-		ScrollBarImageColor3 = Color3.fromRGB(),
-		ScrollBarThickness = 0,
+		ScrollBarImageColor3 = Color3.fromRGB(0, 0, 139),
+		ScrollBarThickness = 12,
 		ScrollingDirection = Enum.ScrollingDirection.Y,
 		Parent = option.mainHolder
 	})
