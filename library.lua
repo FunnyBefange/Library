@@ -768,7 +768,7 @@ local function createList(option, parent, holder)
 		BackgroundTransparency = 1,
 		BorderSizePixel = 0,
 		ScrollBarImageColor3 = Color3.fromRGB(0, 0, 139),
-		ScrollBarThickness = 12,
+		ScrollBarThickness = 6,
 		ScrollingDirection = Enum.ScrollingDirection.Y,
 		Parent = option.mainHolder
 	})
